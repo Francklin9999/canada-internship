@@ -7,12 +7,12 @@
 <p align="center"><strong>Canada-only internships, co-ops, and early-career roles - one overview, two focused lists.</strong></p>
 
 <p align="center">
-  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>494 open</sub>
+  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>491 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>103 open</sub><br>
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1731 open</sub>
+  <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>102 open</sub><br>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1722 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>441 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>442 open</sub>
 </p>
 
 <p align="center">
@@ -21,14 +21,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_internships-1731-238636" alt="1731 open internships">
-  <img src="https://img.shields.io/badge/open_new_grad-441-8250df" alt="441 open new-grad roles">
-  <img src="https://img.shields.io/badge/new_last_7_days-272-d97706" alt="272 new roles in the last 7 days">
-  <img src="https://img.shields.io/badge/hiring_companies-528-0969da" alt="528 hiring companies">
+  <img src="https://img.shields.io/badge/open_internships-1722-238636" alt="1722 open internships">
+  <img src="https://img.shields.io/badge/open_new_grad-442-8250df" alt="442 open new-grad roles">
+  <img src="https://img.shields.io/badge/new_last_7_days-274-d97706" alt="274 new roles in the last 7 days">
+  <img src="https://img.shields.io/badge/hiring_companies-527-0969da" alt="527 hiring companies">
   <img src="https://img.shields.io/badge/updated-2026--11--28-6e7781" alt="Updated November 28, 2026">
 </p>
 
-<p align="center"><sub>Last refreshed Nov 28, 2026 at 03:51 UTC</sub></p>
+<p align="center"><sub>Last refreshed Nov 28, 2026 at 22:00 UTC</sub></p>
 
 > [!TIP]
 > <div align="center"><strong>Pick a list, then start with what changed.</strong> NEW marks roles posted in the last 7 days, and roles posted more than 180 days ago are hidden automatically. Every row is re-checked for a Canadian location before it is published.</div>
@@ -39,20 +39,20 @@
 
 | | Internships & co-ops | New grad & early career |
 |---|---:|---:|
-| Open roles | [1731](INTERNSHIPS.md) | [441](NEW_GRAD.md) |
-| Tech roles | [494](INTERNSHIPS.md#tech-internships) | [103](NEW_GRAD.md#tech-new-grad-roles) |
-| Other roles | [1237](INTERNSHIPS.md#other-internships) | [338](NEW_GRAD.md#other-early-career-roles) |
-| Posted in the last 7 days | 212 | 60 |
-| Hiring companies | 431 | 181 |
+| Open roles | [1722](INTERNSHIPS.md) | [442](NEW_GRAD.md) |
+| Tech roles | [491](INTERNSHIPS.md#tech-internships) | [102](NEW_GRAD.md#tech-new-grad-roles) |
+| Other roles | [1231](INTERNSHIPS.md#other-internships) | [340](NEW_GRAD.md#other-early-career-roles) |
+| Posted in the last 7 days | 212 | 62 |
+| Hiring companies | 430 | 181 |
 | Pay disclosed | 28% | 33% |
 | Remote-friendly | 9 | 6 |
-| Closed in the last 7 days | 146 | 43 |
+| Closed in the last 7 days | 149 | 43 |
 
 ## Newest roles
 
 ### Newest tech internships
 
-**The 50 newest of 494 open tech internships**
+**The 50 newest of 491 open tech internships**
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
@@ -107,11 +107,11 @@
 | Lassonde | Stagiaire - Developpement de solutions intelligence artificielle | Rougemont, Quebec, Canada | French / bilingual | Nov 21, 2026<br><sub>7 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4468820795"><strong>Apply</strong></a> | <!--id:0-->
 | Hewlett Packard Enterprise | Software Development Intern, AI-Assisted Development (Winter 2027) / Stagiaire en developpement de logiciel, developpement assiste par l&#39;IA (Hiver 2027) | Bas-Saint-Laurent, Quebec, Canada | Winter 2027 | Nov 21, 2026<br><sub>7 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4492787473"><strong>Apply</strong></a> | <!--id:0-->
 
-<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 494 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1731 open</sub></p>
+<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 491 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1722 open</sub></p>
 
 ### Newest tech new-grad roles
 
-**The 50 newest of 103 open tech new-grad roles**
+**The 50 newest of 102 open tech new-grad roles**
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
@@ -129,8 +129,8 @@
 | Microart Services, Inc. | NEW Jr. Hardware/Software Test Developer | 1490 Denison St, Markham, ON L3R 9T7, Canada | - | Nov 25, 2026<br><sub>3 days old</sub> | <a href="https://jobs.dayforcehcm.com/en-US/microart/CANDIDATEPORTAL/jobs/792"><strong>Apply</strong></a> | <!--id:324985-->
 | WELLSTAR Technologies | NEW Junior Software Developer - DoctorCare | Canada | - | Nov 25, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4494693286"><strong>Apply</strong></a> | <!--id:0-->
 | Casgrain &amp; Company Limited | NEW JUNIOR PROGRAMMER ANALYST | Montreal, Quebec, Canada | Hybrid / on-site | Nov 25, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4494957378"><strong>Apply</strong></a> | <!--id:0-->
-| Citi | NEW Junior Developer (Java) | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>4 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior-Developer--Java-_261009666"><strong>Apply</strong></a> | <!--id:324876-->
 | Citi | NEW Junior (Java) Developer | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>4 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior--Java--Developer_261009668-1"><strong>Apply</strong></a> | <!--id:324875-->
+| Citi | NEW Junior Developer (Java) | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>4 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior-Developer--Java-_261009666"><strong>Apply</strong></a> | <!--id:324876-->
 | Ciena | NEW Software Engineering - New Grad | Ottawa, Canada- Ottawa- 385 Terry Fox- Bldg B | $72K-$115K/yr - Co-op enrollment - Portfolio / GitHub - Talent pool | Nov 24, 2026<br><sub>4 days old</sub> | <a href="https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171"><strong>Apply</strong></a> | <!--id:324848-->
 | Canonical | NEW Software Engineer - Python - Cloud - graduate level | Canada | 4 week term | Nov 23, 2026<br><sub>5 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4433377410"><strong>Apply</strong></a> | <!--id:0-->
 | Rockland Tech Hub | NEW Jr DeVops  Engineer | Canada | - | Nov 23, 2026<br><sub>5 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4492647417"><strong>Apply</strong></a> | <!--id:0-->
@@ -166,24 +166,24 @@
 | Motorola | Jr. Software Engineer, AI Agent Platform | Ontario Remote Work, More... | - | Nov 10, 2026<br><sub>18 days old</sub> | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300"><strong>Apply</strong></a> | <!--id:320392-->
 | BIS Safety Software | Junior Data Analyst | Sherwood Park, Alberta | $60K-$65K CAD - Hybrid / on-site | Nov 9, 2026<br><sub>19 days old</sub> | <a href="https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b"><strong>Apply</strong></a> | <!--id:323985-->
 
-<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 103 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>441 open</sub></p>
+<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 102 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>442 open</sub></p>
 
 ## Where the roles are
 
 | City or region | Internships | New grad |
 |---|---:|---:|
-| Greater Toronto Area | 550 | 121 |
+| Greater Toronto Area | 546 | 121 |
 | Greater Montreal | 275 | 29 |
 | Metro Vancouver | 142 | 37 |
 | Calgary | 102 | 40 |
-| Ottawa-Gatineau | 103 | 38 |
+| Ottawa-Gatineau | 100 | 38 |
 | Waterloo Region | 53 | 12 |
 | Edmonton | 41 | 16 |
 | Winnipeg | 30 | 10 |
-| Halifax | 9 | 15 |
+| Halifax | 9 | 14 |
 | Quebec City | 7 | 0 |
 | Remote-friendly | 9 | 6 |
-| Other Canadian locations | 455 | 130 |
+| Other Canadian locations | 453 | 132 |
 
 <sub>A role that lists several places counts once in each.</sub>
 
@@ -194,7 +194,7 @@
 | Bombardier | 106 | 3 | 109 |
 | Stantec | 20 | 33 | 53 |
 | Royal Bank of Canada | 44 | 4 | 48 |
-| Saputo | 46 | 0 | 46 |
+| Saputo | 45 | 0 | 45 |
 | PepsiCo Canada | 24 | 20 | 44 |
 | Qualcomm | 40 | 0 | 40 |
 | Walmart | 36 | 1 | 37 |
@@ -208,11 +208,11 @@
 |---|---:|
 | Fall 2026 | 4 |
 | Fall/Winter 2026 | 1 |
-| Winter 2027 | 382 |
+| Winter 2027 | 381 |
 | Winter/Spring 2027 | 2 |
 | Winter/Summer 2027 | 7 |
 | Spring 2027 | 6 |
-| Summer 2027 | 305 |
+| Summer 2027 | 303 |
 | Fall 2027 | 10 |
 
 <details>
@@ -230,9 +230,9 @@
 </div>
 
 <p align="center">
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1731 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1722 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>441 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>442 open</sub>
 </p>
 
 ---
