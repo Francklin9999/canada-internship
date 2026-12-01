@@ -10,9 +10,9 @@
   <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>469 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
   <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>100 open</sub><br>
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1677 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1673 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>431 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>429 open</sub>
 </p>
 
 <p align="center">
@@ -21,14 +21,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_internships-1677-238636" alt="1677 open internships">
-  <img src="https://img.shields.io/badge/open_new_grad-431-8250df" alt="431 open new-grad roles">
-  <img src="https://img.shields.io/badge/new_last_7_days-307-d97706" alt="307 new roles in the last 7 days">
-  <img src="https://img.shields.io/badge/hiring_companies-526-0969da" alt="526 hiring companies">
+  <img src="https://img.shields.io/badge/open_internships-1673-238636" alt="1673 open internships">
+  <img src="https://img.shields.io/badge/open_new_grad-429-8250df" alt="429 open new-grad roles">
+  <img src="https://img.shields.io/badge/new_last_7_days-303-d97706" alt="303 new roles in the last 7 days">
+  <img src="https://img.shields.io/badge/hiring_companies-524-0969da" alt="524 hiring companies">
   <img src="https://img.shields.io/badge/updated-2026--12--01-6e7781" alt="Updated December 1, 2026">
 </p>
 
-<p align="center"><sub>Last refreshed Dec 1, 2026 at 21:09 UTC</sub></p>
+<p align="center"><sub>Last refreshed Dec 1, 2026 at 21:13 UTC</sub></p>
 
 > [!TIP]
 > <div align="center"><strong>Pick a list, then start with what changed.</strong> NEW marks roles posted in the last 7 days, and roles posted more than 180 days ago are hidden automatically. Every row is re-checked for a Canadian location before it is published.</div>
@@ -39,14 +39,14 @@
 
 | | Internships & co-ops | New grad & early career |
 |---|---:|---:|
-| Open roles | [1677](INTERNSHIPS.md) | [431](NEW_GRAD.md) |
+| Open roles | [1673](INTERNSHIPS.md) | [429](NEW_GRAD.md) |
 | Tech roles | [469](INTERNSHIPS.md#tech-internships) | [100](NEW_GRAD.md#tech-new-grad-roles) |
-| Other roles | [1208](INTERNSHIPS.md#other-internships) | [331](NEW_GRAD.md#other-early-career-roles) |
-| Posted in the last 7 days | 246 | 61 |
-| Hiring companies | 429 | 180 |
+| Other roles | [1204](INTERNSHIPS.md#other-internships) | [329](NEW_GRAD.md#other-early-career-roles) |
+| Posted in the last 7 days | 243 | 60 |
+| Hiring companies | 426 | 180 |
 | Pay disclosed | 30% | 31% |
-| Remote-friendly | 9 | 6 |
-| Closed in the last 7 days | 185 | 37 |
+| Remote-friendly | 8 | 6 |
+| Closed in the last 7 days | 189 | 38 |
 
 ## Newest roles
 
@@ -66,11 +66,11 @@
 | BMO | NEW Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $55.5K-$120K/yr - Apply by Dec 28, 2026 - 8 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597"><strong>Apply</strong></a> | <!--id:325096-->
 | BMO | NEW Software Developer, Summer 2027 (Co-op/Internship) - 12 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $55.5K-$120K/yr - Apply by Dec 28, 2026 - 12 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602"><strong>Apply</strong></a> | <!--id:325095-->
 | BMO | NEW Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $55.5K-$120K/yr - Apply by Dec 28, 2027 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568"><strong>Apply</strong></a> | <!--id:325097-->
-| BMO | NEW Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562"><strong>Apply</strong></a> | <!--id:325099-->
 | BMO | NEW Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2027 - 8 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565"><strong>Apply</strong></a> | <!--id:325098-->
+| BMO | NEW Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562"><strong>Apply</strong></a> | <!--id:325099-->
+| BMO | NEW Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, CAN, SCC | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2026 - 8 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1"><strong>Apply</strong></a> | <!--id:325087-->
 | BMO | NEW Cloud Business &amp; Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621"><strong>Apply</strong></a> | <!--id:325088-->
 | BMO | NEW Junior Cybersecurity Intern, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$95K/yr - Apply by Dec 28, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1"><strong>Apply</strong></a> | <!--id:325086-->
-| BMO | NEW Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, CAN, SCC | Summer 2027 - $45K-$100K/yr - Apply by Dec 28, 2026 - 8 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1"><strong>Apply</strong></a> | <!--id:325087-->
 | BMO | NEW Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, FCP | Summer 2027 - $45K-$100K/yr - Apply by Dec 27, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930"><strong>Apply</strong></a> | <!--id:325083-->
 | BMO | NEW Data Science Analyst - Audit AI &amp; Analytics, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, CAN, FCP | Summer 2027 - $55K-$115K/yr - Apply by Dec 27, 2026 - 4 month term - Co-op enrollment | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932"><strong>Apply</strong></a> | <!--id:325081-->
 | CAE | NEW C-IT-175 IT Technologist Intern | Montreal (St. Laurent), Montreal - 8585 Cote-De-Liesse, QC, Canada | 16 week term - French / bilingual - Hybrid / on-site | Nov 30, 2026<br><sub>1 day old</sub> | <a href="https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556"><strong>Apply</strong></a> | <!--id:325065-->
@@ -107,7 +107,7 @@
 | Videotron | Stage informatique au Centre Videotron (Quebec seulement) | Quebec, QC, Canada | - | Nov 24, 2026<br><sub>7 days old</sub> | <a href="https://jobs.smartrecruiters.com/Videotron/744000163474352"><strong>Apply</strong></a> | <!--id:324889-->
 | Videotron | Stagiaire informatique | Montreal, QC, Canada, Remote | Remote | Nov 24, 2026<br><sub>7 days old</sub> | <a href="https://jobs.smartrecruiters.com/Videotron/744000163475630"><strong>Apply</strong></a> | <!--id:324891-->
 
-<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 469 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1677 open</sub></p>
+<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 469 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1673 open</sub></p>
 
 ### Newest tech new-grad roles
 
@@ -166,24 +166,24 @@
 | DataVisor | Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada, Remote | Remote | Nov 13, 2026<br><sub>18 days old</sub> | <a href="https://apply.workable.com/datavisor-jobs/j/14ABD92A86/"><strong>Apply</strong></a> | <!--id:323766-->
 | Affirm | Software Engineer I, Backend (Continuous Delivery) | Remote Canada | $101K-$151K/yr - Remote | Nov 12, 2026<br><sub>19 days old</sub> | <a href="https://job-boards.greenhouse.io/affirm/jobs/8181185003"><strong>Apply</strong></a> | <!--id:323696-->
 
-<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 100 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>431 open</sub></p>
+<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 100 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>429 open</sub></p>
 
 ## Where the roles are
 
 | City or region | Internships | New grad |
 |---|---:|---:|
-| Greater Toronto Area | 551 | 112 |
-| Greater Montreal | 247 | 28 |
+| Greater Toronto Area | 550 | 112 |
+| Greater Montreal | 246 | 27 |
 | Metro Vancouver | 134 | 34 |
 | Calgary | 104 | 42 |
-| Ottawa-Gatineau | 94 | 33 |
+| Ottawa-Gatineau | 94 | 32 |
 | Waterloo Region | 45 | 12 |
 | Edmonton | 38 | 14 |
 | Winnipeg | 29 | 10 |
 | Halifax | 11 | 14 |
 | Quebec City | 6 | 0 |
-| Remote-friendly | 9 | 6 |
-| Other Canadian locations | 449 | 134 |
+| Remote-friendly | 8 | 6 |
+| Other Canadian locations | 448 | 134 |
 
 <sub>A role that lists several places counts once in each.</sub>
 
@@ -191,7 +191,7 @@
 
 | Company | Internships | New grad | Total |
 |---|---:|---:|---:|
-| Bombardier | 77 | 3 | 80 |
+| Bombardier | 76 | 3 | 79 |
 | BMO | 60 | 0 | 60 |
 | Stantec | 19 | 30 | 49 |
 | PepsiCo Canada | 24 | 20 | 44 |
@@ -208,11 +208,11 @@
 |---|---:|
 | Fall 2026 | 2 |
 | Fall/Winter 2026 | 1 |
-| Winter 2027 | 318 |
+| Winter 2027 | 317 |
 | Winter/Spring 2027 | 2 |
 | Winter/Summer 2027 | 7 |
 | Spring 2027 | 7 |
-| Summer 2027 | 342 |
+| Summer 2027 | 341 |
 | Fall 2027 | 9 |
 
 <details>
@@ -230,9 +230,9 @@
 </div>
 
 <p align="center">
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1677 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1673 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>431 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>429 open</sub>
 </p>
 
 ---
