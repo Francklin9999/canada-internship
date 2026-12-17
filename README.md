@@ -7,12 +7,12 @@
 <p align="center"><strong>Canada-only internships, co-ops, and early-career roles - one overview, two focused lists.</strong></p>
 
 <p align="center">
-  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>432 open</sub>
+  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>443 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>91 open</sub><br>
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1594 open</sub>
+  <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>96 open</sub><br>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1616 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>440 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>444 open</sub>
 </p>
 
 <p align="center">
@@ -21,14 +21,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_internships-1594-238636" alt="1594 open internships">
-  <img src="https://img.shields.io/badge/open_new_grad-440-8250df" alt="440 open new-grad roles">
-  <img src="https://img.shields.io/badge/new_last_7_days-336-d97706" alt="336 new roles in the last 7 days">
-  <img src="https://img.shields.io/badge/hiring_companies-479-0969da" alt="479 hiring companies">
+  <img src="https://img.shields.io/badge/open_internships-1616-238636" alt="1616 open internships">
+  <img src="https://img.shields.io/badge/open_new_grad-444-8250df" alt="444 open new-grad roles">
+  <img src="https://img.shields.io/badge/new_last_7_days-366-d97706" alt="366 new roles in the last 7 days">
+  <img src="https://img.shields.io/badge/hiring_companies-499-0969da" alt="499 hiring companies">
   <img src="https://img.shields.io/badge/updated-2026--12--17-6e7781" alt="Updated December 17, 2026">
 </p>
 
-<p align="center"><sub>Last refreshed Dec 17, 2026 at 02:13 UTC</sub></p>
+<p align="center"><sub>Last refreshed Dec 17, 2026 at 14:22 UTC</sub></p>
 
 > [!TIP]
 > <div align="center"><strong>Pick a list, then start with what changed.</strong> NEW marks roles posted in the last 7 days, and roles posted more than 180 days ago are hidden automatically. Every row is re-checked for a Canadian location before it is published.</div>
@@ -39,40 +39,52 @@
 
 | | Internships & co-ops | New grad & early career |
 |---|---:|---:|
-| Open roles | [1594](INTERNSHIPS.md) | [440](NEW_GRAD.md) |
-| Tech roles | [432](INTERNSHIPS.md#tech-internships) | [91](NEW_GRAD.md#tech-new-grad-roles) |
-| Other roles | [1162](INTERNSHIPS.md#other-internships) | [349](NEW_GRAD.md#other-early-career-roles) |
-| Posted in the last 7 days | 278 | 58 |
-| Hiring companies | 385 | 170 |
+| Open roles | [1616](INTERNSHIPS.md) | [444](NEW_GRAD.md) |
+| Tech roles | [443](INTERNSHIPS.md#tech-internships) | [96](NEW_GRAD.md#tech-new-grad-roles) |
+| Other roles | [1173](INTERNSHIPS.md#other-internships) | [348](NEW_GRAD.md#other-early-career-roles) |
+| Posted in the last 7 days | 303 | 63 |
+| Hiring companies | 399 | 181 |
 | Pay disclosed | 31% | 30% |
 | Remote-friendly | 9 | 4 |
-| Closed in the last 7 days | 188 | 45 |
+| Closed in the last 7 days | 182 | 49 |
 
 ## Newest roles
 
 ### Newest tech internships
 
-**The 50 newest of 432 open tech internships**
+**The 50 newest of 443 open tech internships**
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax | 90 WESTERN PKY:BEDFORD | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Talent pool | Dec 17, 2026<br><sub>today</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1"><strong>Apply</strong></a> | <!--id:326233-->
 | Rockwell Automation | NEW Co-op, Robotics Research - Computer Vision | Waterloo, Ontario, Canada, Canada-Ontario-Waterloo | $20-$32/hr - Co-op enrollment - Hybrid / on-site | Dec 17, 2026<br><sub>today</sub> | <a href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111"><strong>Apply</strong></a> | <!--id:325736-->
+| CGI | NEW Coop - AI Developer | Edmonton, Alberta, Canada | Co-op enrollment | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503416880"><strong>Apply</strong></a> | <!--id:0-->
+| Ededge Groups | NEW Data Analyst Intern | Canada | - | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4502425262"><strong>Apply</strong></a> | <!--id:0-->
+| RBC | NEW 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax | Bedford, Nova Scotia, Canada | Summer 2027 - 4 month term | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503462297"><strong>Apply</strong></a> | <!--id:0-->
+| RBC | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Technical Systems Analyst, 8-12 Months | Toronto, Ontario, Canada | Summer 2027 - 12 month term - Co-op enrollment - Student status | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503463347"><strong>Apply</strong></a> | <!--id:0-->
+| IG Wealth Management | NEW Summer Intern 2027 - AI Internship Program | Manitoba, Canada | - | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503293695"><strong>Apply</strong></a> | <!--id:0-->
 | SAP IT Business Systeme | NEW SAP iXp Intern - Planning and Analytics Specialist | Vancouver,, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167531500"><strong>Apply</strong></a> | <!--id:326236-->
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Technical Systems Analyst, 8-12 Months | TORONTO, Ontario, Canada, RBC WATERPARK PLACE, 88 QUEENS QUAY W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 12 month term - Co-op enrollment - Student status | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1"><strong>Apply</strong></a> | <!--id:326163-->
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Quality Engineering &amp; Automation, 4-8 Months | 3 Locations, TORONTO Ontario Canada | Summer 2027 - 8 month term - Co-op enrollment - Student status | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-2"><strong>Apply</strong></a> | <!--id:326164-->
 | Superhuman | NEW Machine Learning Research Intern | Hub - Toronto, Hub - New York | $55 - $72 per hour - Multiple Ranges - Hybrid / on-site | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81"><strong>Apply</strong></a> | <!--id:326191-->
+| Bentley Systems | NEW Software Developer Intern | Calgary, Alberta, Canada, Canada Calgary AB Office | Apply by Dec 30, 2026 | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://bentleysystems.wd5.myworkdayjobs.com/seequent/job/Calgary-Alberta-Canada/Software-Developer-Intern_R174"><strong>Apply</strong></a> | <!--id:326259-->
+| Cisco | NEW Software Developer Embedded Systems I (Co-op) - Canada | 6 Locations, Kanata Ontario Canada | $44K-$185K/yr - Co-op enrollment - Student status - Portfolio / GitHub | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111"><strong>Apply</strong></a> | <!--id:319817-->
 | Celestica | NEW Student Intern, Salesforce Developer 1 | Toronto, ON, CA | $23-$30/hr - 16 month term - Hybrid / on-site - Student status | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833/"><strong>Apply</strong></a> | <!--id:0-->
+| CN | NEW Intern Environmental Data Analytics and Dashboards - Indigenous | Toronto, Ontario, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4502163293"><strong>Apply</strong></a> | <!--id:0-->
+| CN | NEW Stage - Analytique des donnees environnementales et tableaux de bord - Autochtone | Toronto, Ontario, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4503237200"><strong>Apply</strong></a> | <!--id:0-->
+| SAP | NEW SAP iXp Intern - Planning and Analytics Specialist | Vancouver, British Columbia, Canada | $26-$37/hr - 8 month term - Portfolio / GitHub | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4501624405"><strong>Apply</strong></a> | <!--id:0-->
+| Seequent | NEW Software Developer Intern | Calgary, Alberta, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4503264758"><strong>Apply</strong></a> | <!--id:0-->
+| Mackenzie Investments | NEW Summer 2027 Intern - AI Program | Greater Toronto Area, Canada | Summer 2027 - $50K-$53K/yr - Hybrid / on-site - Returning to school | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4503276713"><strong>Apply</strong></a> | <!--id:0-->
+| KPMG Canada | NEW Stagiaire en developpement de solutions d&#39;IA (stage ou programme cooperatif), mai a aout 2027 | Toronto, Ontario, Canada | Co-op enrollment | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4503276409"><strong>Apply</strong></a> | <!--id:0-->
 | Royal Bank of Canada | NEW Summer 2027 Student - Data Analyst, Personal Banking (4, 8, 12 Months) | TORONTO, Ontario, Canada, RBC WATERPARK PLACE, 88 QUEENS QUAY W:TORONTO | Summer 2027 - Apply by Jan 25, 2027 - 12 month term - Co-op enrollment - Student status | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1"><strong>Apply</strong></a> | <!--id:325963-->
-| Jonas Software | NEW AI Engineer Intern | Canada - Markham - Ontario | - | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Engineer-Intern_R55956-1"><strong>Apply</strong></a> | <!--id:326081-->
 | BMO | NEW Junior Cloud Engineer, Summer 2027 (Co-op/Internship) - 16 months | Toronto, ON, CAN, BMOPLACE | Summer 2027 - $45K-$100K/yr - Apply by Dec 19, 2026 - 16 month term - Co-op enrollment | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cloud-Engineer--Summer-2027--Co-op-Internship----16-months_R260029417"><strong>Apply</strong></a> | <!--id:321851-->
-| Acumatica | NEW Intern Developer/ Stagiaire developpeur | Montreal, QC, Canada | - | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://jobs.smartrecruiters.com/Acumatica/744000167242234"><strong>Apply</strong></a> | <!--id:326115-->
+| Acumatica | NEW Intern Developer/ Stagiaire developpeur | Montreal, QC, Canada | - | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://jobs.smartrecruiters.com/Acumatica/744000167242234"><strong>Apply</strong></a> | <!--id:326116-->
 | Green Infrastructure Partners | NEW Information Technology Co-op | Markham, ON, Headquarters, Markham, ON | $22-$24/hr - Co-op enrollment - Student status - Possible repost | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://gipi.wd3.myworkdayjobs.com/careers/job/Markham-ON/Information-Technology-Co-op_R10426"><strong>Apply</strong></a> | <!--id:326016-->
-| Mackenzie Investments | NEW Summer Intern 2027 - Investment Management - AI Fixed Income | Montreal, QC, Canada | Summer 2027 - $68.25K/yr - French / bilingual - Hybrid / on-site | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&amp;needsRedirect=false"><strong>Apply</strong></a> | <!--id:0-->
 | CN | NEW Intern-Stage Software Engineering Developer - Developpeur en genie logiciel | Montreal, Quebec, Canada | - | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4502273232"><strong>Apply</strong></a> | <!--id:0-->
+| Mackenzie Investments | NEW Summer Intern 2027 - Investment Management - AI Fixed Income | Montreal, QC, Canada | Summer 2027 - $68.25K/yr - French / bilingual - Hybrid / on-site | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&amp;needsRedirect=false"><strong>Apply</strong></a> | <!--id:0-->
 | Royal Bank of Canada | NEW 2027 Summer - ECCO, Data Intern (4 Months) | TORONTO, Ontario, Canada, BAY WELLINGTON TOWER, 181 BAY ST:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1"><strong>Apply</strong></a> | <!--id:325975-->
-| Royal Bank of Canada | NEW 2027 Summer - CDO, Data Analyst Intern (4 Months) | HALIFAX, Nova Scotia, Canada, 175 WESTERN PKY:BEDFORD | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806-1"><strong>Apply</strong></a> | <!--id:325973-->
 | Royal Bank of Canada | NEW 2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months) | TORONTO, Ontario, Canada, 180 WELLINGTON ST W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1"><strong>Apply</strong></a> | <!--id:325970-->
+| Royal Bank of Canada | NEW 2027 Summer - CDO, Data Analyst Intern (4 Months) | HALIFAX, Nova Scotia, Canada, 175 WESTERN PKY:BEDFORD | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806-1"><strong>Apply</strong></a> | <!--id:325973-->
 | Royal Bank of Canada | NEW 2027 Summer - ECCO, Data Scientist Intern (4 Months) | TORONTO, Ontario, Canada, 180 WELLINGTON ST W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133"><strong>Apply</strong></a> | <!--id:325974-->
 | Royal Bank of Canada | NEW 2027 Summer - HR, AI Engineer Intern (4 Months) | TORONTO, Ontario, Canada, 180 WELLINGTON ST W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1"><strong>Apply</strong></a> | <!--id:325958-->
 | Royal Bank of Canada | NEW 2027 Corporate Treasury, Summer Risk Initiatives &amp; Infrastructure, Intern (4 Months) | TORONTO, Ontario, Canada, RBC CENTRE, 155 WELLINGTON ST W:TORONTO | Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Student status | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Corporate-Treasury--Summer-Risk-Initiatives---Infrastructure--Intern--4-Months-_R-0000194988-1"><strong>Apply</strong></a> | <!--id:325955-->
@@ -84,40 +96,33 @@
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Data Specialists, 4-12 months | 2 Locations, TORONTO Ontario Canada | Summer 2027 - 12 month term - Co-op enrollment - Student status | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3"><strong>Apply</strong></a> | <!--id:325932-->
 | Mastercard | NEW Software Engineer Intern, Summer 2027 - Vancouver, Canada | Vancouver, Canada | Summer 2027 - Graduating 2027 - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620"><strong>Apply</strong></a> | <!--id:325890-->
 | Capital One | NEW Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271"><strong>Apply</strong></a> | <!--id:325883-->
-| Capital One | NEW Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201"><strong>Apply</strong></a> | <!--id:325886-->
 | Capital One | NEW Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266"><strong>Apply</strong></a> | <!--id:325885-->
-| Capital One | NEW Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273"><strong>Apply</strong></a> | <!--id:325882-->
+| Capital One | NEW Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201"><strong>Apply</strong></a> | <!--id:325886-->
 | Capital One | NEW Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269"><strong>Apply</strong></a> | <!--id:325884-->
+| Capital One | NEW Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273"><strong>Apply</strong></a> | <!--id:325882-->
 | Capital One | NEW Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 | Toronto, ON, Toronto, Ontario | Summer 2027 - $33.33-$48.72/hr - Hybrid / on-site - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268"><strong>Apply</strong></a> | <!--id:325887-->
 | Hitachi Energy | NEW Network Design Intern (Winter 2027, 4months) | Toronto, Ontario, Canada, (RSBU) Toronto | Winter 2027 - $23-$30/hr - 4 month term - Co-op enrollment | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Network-Design-Intern--Winter-2027--4months-_R0146650"><strong>Apply</strong></a> | <!--id:325852-->
 | Videotron | NEW Etudiant e informatique au Centre Videotron (Quebec seulement) | Quebec, QC, Canada | - | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://jobs.smartrecruiters.com/Videotron/744000167023739"><strong>Apply</strong></a> | <!--id:325984-->
 | Orennia | NEW Analytics Intern | Calgary Headquarters | 12 month term - Returning to school - Student status | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008"><strong>Apply</strong></a> | <!--id:325982-->
 | Rockwell Automation | NEW Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo, Ontario, Canada, Canada-Ontario-Waterloo | Summer 2027 - $20-$32/hr - Apply by Dec 21, 2026 - Co-op enrollment - Graduating 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110"><strong>Apply</strong></a> | <!--id:325848-->
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months | TORONTO, Ontario, Canada, RBC CENTRE, 155 WELLINGTON ST W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Talent pool | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1"><strong>Apply</strong></a> | <!--id:325837-->
-| Royal Bank of Canada | NEW 2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months | TORONTO, Ontario, Canada, RBC WATERPARK PLACE, 88 QUEENS QUAY W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 8 month term - Co-op enrollment - Student status | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2"><strong>Apply</strong></a> | <!--id:325839-->
-| Royal Bank of Canada | NEW 2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months | MONTREAL, Quebec, Canada, 1 PLACE VILLE MARIE:MONTREAL | Summer 2027 - Apply by Jan 18, 2027 - 4 month term - Co-op enrollment - Talent pool | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042-1"><strong>Apply</strong></a> | <!--id:325836-->
-| Royal Bank of Canada | NEW 2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months | 2 Locations, TORONTO Ontario Canada | Summer 2027 - 8 month term - Co-op enrollment - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2"><strong>Apply</strong></a> | <!--id:325838-->
-| Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Software Developer, 8-12 Months | 5 Locations, TORONTO Ontario Canada | Summer 2027 - 12 month term - 8 month term - Co-op enrollment | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2"><strong>Apply</strong></a> | <!--id:325842-->
-| Lumeto | NEW Intern - Quality Assurance (QA) | Toronto, Ontario | $18-$23/hr - 16 week term - Student status | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://lumeto.bamboohr.com/careers/67"><strong>Apply</strong></a> | <!--id:326136-->
-| Solace | NEW Software Developer in Test (Co-op Student) | Ottawa, Ontario | Winter 2027 - $26 - $36/hr - 4 month term - Co-op enrollment | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://solace.bamboohr.com/careers/840"><strong>Apply</strong></a> | <!--id:326195-->
-| RBC | NEW Developpeur de logiciel, Marches de capitaux, Services technologiques et quantitatifs - Hiver 2027 (Montreal), 4 mois- FR | Montreal-Ouest, Quebec, Canada | Winter 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4500974493"><strong>Apply</strong></a> | <!--id:0-->
-| Agnico Eagle Mines Limited | NEW (Ete 2027) Stagiaire - Programmeur (Developpeur)-FR | Rouyn-Noranda, Quebec, Canada | Summer 2027 | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4501998847"><strong>Apply</strong></a> | <!--id:0-->
-| IG Wealth Management | NEW Summer Intern 2027 - Platform Developer (Winnipeg Office) | Manitoba, Canada | - | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4501912952"><strong>Apply</strong></a> | <!--id:0-->
-| SAP | NEW SAP iXp Intern - Agile Developer, Business Data Cloud | Vancouver, British Columbia, Canada | - | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4492635419"><strong>Apply</strong></a> | <!--id:0-->
-| Connor, Clark &amp; Lunn Investment Management (CC&amp;L) | NEW Quantitative Equity Developer Intern | Vancouver, British Columbia, Canada | $12K/yr - Cover letter - Portfolio / GitHub - Transcript | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4459360609"><strong>Apply</strong></a> | <!--id:0-->
-| Siemens Healthineers | NEW Application Software Developer Co-Op | Ottawa, Ontario, Canada | Co-op enrollment | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4499935568"><strong>Apply</strong></a> | <!--id:0-->
 
-<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 432 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1594 open</sub></p>
+<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 443 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1616 open</sub></p>
 
 ### Newest tech new-grad roles
 
-**The 50 newest of 91 open tech new-grad roles**
+**The 50 newest of 96 open tech new-grad roles**
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
 | Central 1 Credit Union | NEW Junior Data Engineer-(Hybrid) | 2 Locations, Vancouver | $65K-$78K/yr - Hybrid / on-site - Talent pool - Possible repost | Dec 17, 2026<br><sub>today</sub> | <a href="https://central1resources.wd10.myworkdayjobs.com/Central1/job/Vancouver/Junior-Data-Engineer--Hybrid-_R1784"><strong>Apply</strong></a> | <!--id:326235-->
-| Sun Life | NEW Student, Junior Strategy Analyst (AI Strategy) (Summer 2027) | 3 Locations, Toronto Ontario | Summer 2027 - 4 month term - 8 month term - Co-op enrollment | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://sunlife.wd3.myworkdayjobs.com/Campus/job/Toronto-Ontario/Student--Junior-Strategy-Analyst--AI-Strategy---Summer-2027-_JR00130654"><strong>Apply</strong></a> | <!--id:326119-->
+| Central 1 | NEW Junior Data Engineer-(Hybrid) | Toronto, Ontario, Canada | $65K-$78K/yr - Hybrid / on-site - Talent pool - Possible repost | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503414693"><strong>Apply</strong></a> | <!--id:0-->
+| Quartier AI | NEW Junior Software Engineer | Ottawa, Ontario, Canada | - | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4502414584"><strong>Apply</strong></a> | <!--id:0-->
+| STRIVE Recruitment Inc. | NEW Junior Software Engineer | Vancouver, British Columbia, Canada | - | Dec 17, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4503413871"><strong>Apply</strong></a> | <!--id:0-->
 | Solace | NEW Junior Software Developer | Ottawa, Ontario | $85K-$105K/yr - Hybrid / on-site - Portfolio / GitHub | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://solace.bamboohr.com/careers/841"><strong>Apply</strong></a> | <!--id:326197-->
+| Astek | NEW Developpeur(se) Guidewire : BillingCenter / InsuranceSuite (Junior a Specialiste) | St-Hyacinthe, Quebec, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4502301123"><strong>Apply</strong></a> | <!--id:0-->
+| IBM | NEW Confluent Entry Level Software Engineer | Toronto, Ontario, Canada | $88.5K-$125.5K/yr - Graduating 2027 | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4501618645"><strong>Apply</strong></a> | <!--id:0-->
+| EngRadar | NEW [2027] Software Engineer, Rendering - Early Career | Vancouver, British Columbia, Canada | - | Dec 16, 2026<br><sub>1 day old</sub> | <a href="https://www.linkedin.com/jobs/view/4503223595"><strong>Apply</strong></a> | <!--id:0-->
 | Roblox | NEW [2027] Software Engineer, Rendering - Early Career | Vancouver, British Columbia, Canada | $145K CAD - Hybrid / on-site - Talent pool | Dec 15, 2026<br><sub>2 days old</sub> | <a href="https://careers.roblox.com/jobs/8435829?gh_jid=8435829"><strong>Apply</strong></a> | <!--id:326124-->
 | Amplitude | NEW Software Engineer I, Session Replay - Product Engineering | Vancouver | Winter 2026 - 12 week term | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc"><strong>Apply</strong></a> | <!--id:326015-->
 | Amplitude | NEW Software Engineer I, Session Replay - Infrastructure | Vancouver | Winter 2026 - 12 week term | Dec 14, 2026<br><sub>3 days old</sub> | <a href="https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f"><strong>Apply</strong></a> | <!--id:326014-->
@@ -133,8 +138,8 @@
 | Atlassian | Software Engineer, 2027 Graduate Canada | Canada | $94.5K/yr - Graduating 2027 - Hybrid / on-site - Student status | Dec 10, 2026<br><sub>7 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4467794140"><strong>Apply</strong></a> | <!--id:0-->
 | Intuit | Software Developer 1, TurboTax Canada | Toronto, Ontario, Canada | $94K-$127K/yr - Possible repost | Dec 10, 2026<br><sub>7 days old</sub> | <a href="https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688"><strong>Apply</strong></a> | <!--id:0-->
 | S&amp;P Global | Engineer I, Software Development | Toronto, CAN, CA - TORONTO 22 ADELAIDE STREET WEST | Hybrid / on-site | Dec 9, 2026<br><sub>8 days old</sub> | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/Engineer-I--Software-Development_332917-1"><strong>Apply</strong></a> | <!--id:325546-->
-| DFX5 | AI Engineer - Entry Level | Toronto, Ontario | Co-op enrollment - Portfolio / GitHub | Dec 9, 2026<br><sub>8 days old</sub> | <a href="https://dfx5hq.bamboohr.com/careers/68"><strong>Apply</strong></a> | <!--id:326140-->
 | DFX5 | AWS Developer - Entry Level | Toronto, Ontario | Co-op enrollment - Portfolio / GitHub | Dec 9, 2026<br><sub>8 days old</sub> | <a href="https://dfx5hq.bamboohr.com/careers/70"><strong>Apply</strong></a> | <!--id:326142-->
+| DFX5 | AI Engineer - Entry Level | Toronto, Ontario | Co-op enrollment - Portfolio / GitHub | Dec 9, 2026<br><sub>8 days old</sub> | <a href="https://dfx5hq.bamboohr.com/careers/68"><strong>Apply</strong></a> | <!--id:326140-->
 | TD | Associate Software Engineer | Toronto, Ontario, Canada | - | Dec 9, 2026<br><sub>8 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4500474983"><strong>Apply</strong></a> | <!--id:0-->
 | Remarcable | Associate Analytics Engineer | Vancouver, BC (Hybrid) | CA$91K - CA$119K - Offers Bonus - Co-op enrollment - Hybrid / on-site | Dec 8, 2026<br><sub>9 days old</sub> | <a href="https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3"><strong>Apply</strong></a> | <!--id:325543-->
 | McKesson | Associate ServiceNow AI Developer | CAN, ON, Mississauga, Mississauga, ON, CAN - 2300 Meadowvale Blvd (MC74) | $56.8K-$75.7K/yr - Co-op enrollment - Hybrid / on-site | Dec 8, 2026<br><sub>9 days old</sub> | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779"><strong>Apply</strong></a> | <!--id:325504-->
@@ -150,40 +155,35 @@
 | agileDSS | Data Engineer Junior | Montreal, Quebec, Canada, Montreal, Canada | Portfolio / GitHub | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://agiledss.recruitee.com/o/data-engineer-junior"><strong>Apply</strong></a> | <!--id:325448-->
 | TD Bank | Engineer I (OFSAA FCCM / ECM Developer) | Toronto, Ontario, TD Centre - South - 79 Wellington Street West, Toronto, Ontario | $81.6K-$115.2K/yr - Apply by Feb 28, 2027 - Assessment likely - Portfolio / GitHub - Talent pool | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-I--OFSAA-FCCM---ECM-Developer-_R_1523621"><strong>Apply</strong></a> | <!--id:325352-->
 | TEHORA inc. | Programmeur(euse) junior BackEnd C# / .NET Core | Quebec, Quebec, Canada | - | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4498217416"><strong>Apply</strong></a> | <!--id:0-->
+| Revature | Entry Level Software Developer | Mississauga, Ontario, Canada | $65K/yr - Canadian work authorization - Assessment likely | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4497155074"><strong>Apply</strong></a> | <!--id:0-->
+| Jabil | Junior Firmware Development Engineer | Kanata, Ontario, Canada | - | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4496220846"><strong>Apply</strong></a> | <!--id:0-->
 | Loblaw Companies Limited | Data Engineer I | Brampton, Ontario, Canada | Co-op enrollment - Hybrid / on-site - Talent pool | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4498262441"><strong>Apply</strong></a> | <!--id:0-->
 | TEHORA inc. | Programmeur(euse) junior BackEnd Python | Quebec, Quebec, Canada | - | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4498208581"><strong>Apply</strong></a> | <!--id:0-->
-| Jabil | Junior Firmware Development Engineer | Kanata, Ontario, Canada | - | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4496220846"><strong>Apply</strong></a> | <!--id:0-->
-| Revature | Entry Level Software Developer | Mississauga, Ontario, Canada | $65K/yr - Canadian work authorization - Assessment likely | Dec 3, 2026<br><sub>14 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4497155074"><strong>Apply</strong></a> | <!--id:0-->
 | AtkinsRealis | New Graduate, Process Engineering &amp; Automation Division | CA.ON.Toronto.191 The West Mall | Graduating 2027 - Hybrid / on-site | Nov 30, 2026<br><sub>17 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONToronto191-The-West-Mall/New-Graduate--Process-Engineering---Automation-Division_R-162444"><strong>Apply</strong></a> | <!--id:317481-->
 | Walmart | (CAN) Asset Protection Associate Security License Required | (CAN) ON SCARBOROUGH 03159 WM SUPERCENTER | - | Nov 26, 2026<br><sub>21 days old</sub> | <a href="https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-SCARBOROUGH-03159-WM-SUPERCENTER/XMLNAME--CAN--Asset-Protection-Associate-Security-License-Required_R-2722430"><strong>Apply</strong></a> | <!--id:324993-->
 | MDA | Junior Test Engineer - Payload, Platform and Spacecraft | Sainte-Anne-de-Bellevue, QC, Canada | - | Nov 25, 2026<br><sub>22 days old</sub> | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=be0bdc3b-5dba-4999-ae2d-92b7368c4eb2"><strong>Apply</strong></a> | <!--id:324940-->
 | Microart Services, Inc. | Jr. Hardware/Software Test Developer | 1490 Denison St, Markham, ON L3R 9T7, Canada | - | Nov 25, 2026<br><sub>22 days old</sub> | <a href="https://jobs.dayforcehcm.com/en-US/microart/CANDIDATEPORTAL/jobs/792"><strong>Apply</strong></a> | <!--id:324985-->
-| Citi | Junior (Java) Developer | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>23 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior--Java--Developer_261009668-1"><strong>Apply</strong></a> | <!--id:324875-->
 | Citi | Junior Developer (Java) | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>23 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior-Developer--Java-_261009666"><strong>Apply</strong></a> | <!--id:324876-->
-| Questrade Financial Group | Junior Cybersecurity Specialist, Incident Response (Contract) | Toronto, Ontario, Canada | $75K-$80K CAD - 13 month term - Hybrid / on-site | Nov 22, 2026<br><sub>25 days old</sub> | <a href="https://job-boards.greenhouse.io/questrade/jobs/4504815009"><strong>Apply</strong></a> | <!--id:325365-->
-| Ciena | Embedded Software Developer - New Grad | Ottawa, Canada- Ottawa- 385 Terry Fox- Bldg B | $76.2K-$121.8K/yr - Co-op enrollment | Nov 21, 2026<br><sub>26 days old</sub> | <a href="https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147"><strong>Apply</strong></a> | <!--id:324018-->
-| Baxter International | Quality Engineer I, QA Systems | Alliston, Ontario, ON0900 - Alliston | $72.08K-$108.12K/yr - Possible repost | Nov 20, 2026<br><sub>27 days old</sub> | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Alliston-Ontario/Quality-Engineer-I--QA-Systems_JR-212007-1"><strong>Apply</strong></a> | <!--id:323295-->
-| McKesson | Analyst, IT Vendor Management - New Grad Opportunity | CAN, ON, Mississauga, Mississauga, ON, CAN - 2300 Meadowvale Blvd (MC74) | $81.5K-$108.6K/yr - Apply by Dec 18, 2026 - Co-op enrollment - Graduating 2026 - Portfolio / GitHub | Nov 19, 2026<br><sub>28 days old</sub> | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Analyst--IT-Vendor-Management---New-Grad-Opportunity_JR0153988"><strong>Apply</strong></a> | <!--id:320365-->
-| Gradient MSP | Junior Full Stack Developer | Canada | - | Nov 19, 2026<br><sub>28 days old</sub> | <a href="https://gradientmsp.bamboohr.com/careers/72"><strong>Apply</strong></a> | <!--id:324313-->
+| Citi | Junior (Java) Developer | Mississauga Ontario Canada, 5900 HURONTARIO STREET  MISSISSAUGA | $79.32K-$110.68K/yr | Nov 24, 2026<br><sub>23 days old</sub> | <a href="https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior--Java--Developer_261009668-1"><strong>Apply</strong></a> | <!--id:324875-->
 
-<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 91 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>440 open</sub></p>
+<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 96 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>444 open</sub></p>
 
 ## Where the roles are
 
 | City or region | Internships | New grad |
 |---|---:|---:|
-| Greater Toronto Area | 620 | 124 |
-| Greater Montreal | 192 | 24 |
-| Metro Vancouver | 94 | 43 |
-| Calgary | 83 | 45 |
-| Ottawa-Gatineau | 82 | 33 |
-| Waterloo Region | 33 | 12 |
-| Edmonton | 26 | 16 |
-| Winnipeg | 25 | 8 |
-| Halifax | 18 | 12 |
+| Greater Toronto Area | 627 | 126 |
+| Greater Montreal | 193 | 26 |
+| Metro Vancouver | 96 | 45 |
+| Calgary | 87 | 45 |
+| Ottawa-Gatineau | 89 | 35 |
+| Waterloo Region | 33 | 10 |
+| Edmonton | 27 | 16 |
+| Winnipeg | 24 | 8 |
+| Halifax | 17 | 13 |
 | Quebec City | 8 | 0 |
 | Remote-friendly | 9 | 4 |
-| Other Canadian locations | 452 | 137 |
+| Other Canadian locations | 454 | 134 |
 
 <sub>A role that lists several places counts once in each.</sub>
 
@@ -192,13 +192,13 @@
 | Company | Internships | New grad | Total |
 |---|---:|---:|---:|
 | Royal Bank of Canada | 133 | 5 | 138 |
-| BMO | 63 | 1 | 64 |
+| BMO | 62 | 1 | 63 |
+| Walmart | 50 | 1 | 51 |
 | Stantec | 17 | 32 | 49 |
-| Walmart | 45 | 1 | 46 |
 | PepsiCo Canada | 24 | 20 | 44 |
-| AtkinsRealis | 17 | 22 | 39 |
 | Bombardier | 37 | 2 | 39 |
 | Saputo | 38 | 0 | 38 |
+| AtkinsRealis | 13 | 22 | 35 |
 | Canadian Natural | 35 | 0 | 35 |
 | Qualcomm | 34 | 0 | 34 |
 
@@ -207,11 +207,11 @@
 | Term | Open internships |
 |---|---:|
 | Fall 2026 | 1 |
-| Winter 2027 | 175 |
+| Winter 2027 | 171 |
 | Winter/Fall 2027 | 1 |
 | Winter/Summer 2027 | 5 |
 | Spring 2027 | 13 |
-| Summer 2027 | 472 |
+| Summer 2027 | 471 |
 | Fall 2027 | 13 |
 | Winter 2028 | 1 |
 
@@ -230,9 +230,9 @@
 </div>
 
 <p align="center">
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1594 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1616 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>440 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>444 open</sub>
 </p>
 
 ---
