@@ -7,12 +7,12 @@
 <p align="center"><strong>Canada-only internships, co-ops, and early-career roles - one overview, two focused lists.</strong></p>
 
 <p align="center">
-  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>465 open</sub>
+  <a href="INTERNSHIPS.md#tech-internships"><strong>Tech internships</strong></a> <sub>464 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
   <a href="NEW_GRAD.md#tech-new-grad-roles"><strong>Tech new grad</strong></a> <sub>93 open</sub><br>
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1684 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1677 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>444 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>443 open</sub>
 </p>
 
 <p align="center">
@@ -21,14 +21,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_internships-1684-238636" alt="1684 open internships">
-  <img src="https://img.shields.io/badge/open_new_grad-444-8250df" alt="444 open new-grad roles">
-  <img src="https://img.shields.io/badge/new_last_7_days-459-d97706" alt="459 new roles in the last 7 days">
+  <img src="https://img.shields.io/badge/open_internships-1677-238636" alt="1677 open internships">
+  <img src="https://img.shields.io/badge/open_new_grad-443-8250df" alt="443 open new-grad roles">
+  <img src="https://img.shields.io/badge/new_last_7_days-452-d97706" alt="452 new roles in the last 7 days">
   <img src="https://img.shields.io/badge/hiring_companies-511-0969da" alt="511 hiring companies">
   <img src="https://img.shields.io/badge/updated-2026--12--19-6e7781" alt="Updated December 19, 2026">
 </p>
 
-<p align="center"><sub>Last refreshed Dec 19, 2026 at 02:02 UTC</sub></p>
+<p align="center"><sub>Last refreshed Dec 19, 2026 at 19:02 UTC</sub></p>
 
 > [!TIP]
 > <div align="center"><strong>Pick a list, then start with what changed.</strong> NEW marks roles posted in the last 7 days, and roles posted more than 180 days ago are hidden automatically. Every row is re-checked for a Canadian location before it is published.</div>
@@ -39,20 +39,20 @@
 
 | | Internships & co-ops | New grad & early career |
 |---|---:|---:|
-| Open roles | [1684](INTERNSHIPS.md) | [444](NEW_GRAD.md) |
-| Tech roles | [465](INTERNSHIPS.md#tech-internships) | [93](NEW_GRAD.md#tech-new-grad-roles) |
-| Other roles | [1219](INTERNSHIPS.md#other-internships) | [351](NEW_GRAD.md#other-early-career-roles) |
-| Posted in the last 7 days | 396 | 63 |
+| Open roles | [1677](INTERNSHIPS.md) | [443](NEW_GRAD.md) |
+| Tech roles | [464](INTERNSHIPS.md#tech-internships) | [93](NEW_GRAD.md#tech-new-grad-roles) |
+| Other roles | [1213](INTERNSHIPS.md#other-internships) | [350](NEW_GRAD.md#other-early-career-roles) |
+| Posted in the last 7 days | 391 | 61 |
 | Hiring companies | 412 | 177 |
 | Pay disclosed | 30% | 30% |
 | Remote-friendly | 11 | 4 |
-| Closed in the last 7 days | 189 | 38 |
+| Closed in the last 7 days | 187 | 39 |
 
 ## Newest roles
 
 ### Newest tech internships
 
-**The 50 newest of 465 open tech internships**
+**The 50 newest of 464 open tech internships**
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
@@ -107,7 +107,7 @@
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Technical Systems Analyst, 8-12 Months | TORONTO, Ontario, Canada, RBC WATERPARK PLACE, 88 QUEENS QUAY W:TORONTO | Summer 2027 - Apply by Jan 18, 2027 - 12 month term - Co-op enrollment - Student status | Dec 16, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1"><strong>Apply</strong></a> | <!--id:326163-->
 | Royal Bank of Canada | NEW 2027 Summer Student Opportunities Technology &amp; Operations - Quality Engineering &amp; Automation, 4-8 Months | 3 Locations, TORONTO Ontario Canada | Summer 2027 - 8 month term - Co-op enrollment - Student status | Dec 16, 2026<br><sub>3 days old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Quality-Engineering---Automation--4-8-Months_R-0000194816-2"><strong>Apply</strong></a> | <!--id:326164-->
 
-<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 465 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1684 open</sub></p>
+<p><a href="INTERNSHIPS.md#tech-internships"><strong>See all 464 tech internships</strong></a> - <a href="INTERNSHIPS.md"><strong>Browse every internship &amp; co-op</strong></a> <sub>1677 open</sub></p>
 
 ### Newest tech new-grad roles
 
@@ -141,7 +141,7 @@
 | MDA | Junior Quality Assurance Engineer - Electronics | Sainte-Anne-de-Bellevue, QC, Canada | - | Dec 11, 2026<br><sub>8 days old</sub> | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=652fef06-99d9-48dc-a52c-f65ae1348e4e"><strong>Apply</strong></a> | <!--id:325817-->
 | Export Development Canada | EDC Student / New Grad Positions - Technology and Analytics (Ongoing Winter 2027 | Ottawa, Ontario, Canada, Toronto, Ontario, Canada, Montreal, Quebec, Canada, Calgary, Alberta, Canada, Vancouver, British Columbia, Canada, Halifax, Nova Scotia, Canada | Winter 2027 - Possible repost | Dec 11, 2026<br><sub>8 days old</sub> | <a href="https://apply.workable.com/export-development-canada/j/6F6AD50267/"><strong>Apply</strong></a> | <!--id:325791-->
 | CIMA+ | Structural EIT - Infrastructure | Vancouver, British Columbia, Canada | - | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://jobs.smartrecruiters.com/CIMA2/744000166326759"><strong>Apply</strong></a> | <!--id:325591-->
-| TD Bank | Associate Software Engineer | Toronto, Ontario, 310/320 Front Street West Corporate, Toronto, Ontario | $59.5K-$84K/yr - Apply by Dec 24, 2026 - Assessment likely - Talent pool | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522720"><strong>Apply</strong></a> | <!--id:325649-->
+| TD Bank | Associate Software Engineer | Toronto, Ontario, 310/320 Front Street West Corporate, Toronto, Ontario | $59.5K-$84K/yr - Apply by Dec 23, 2026 - Assessment likely - Talent pool | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522710"><strong>Apply</strong></a> | <!--id:325648-->
 | Ciena | Routing/IP Software Engineer - New Grad | Ottawa, Ontario, Canada | $71.9K-$114.9K/yr - Co-op enrollment - Hybrid / on-site - Portfolio / GitHub | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4484107617"><strong>Apply</strong></a> | <!--id:0-->
 | Atlassian | Software Engineer, 2027 Graduate Canada | Canada | $94.5K/yr - Graduating 2027 - Hybrid / on-site - Student status | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4467794140"><strong>Apply</strong></a> | <!--id:0-->
 | Intuit | Software Developer 1, TurboTax Canada | Toronto, Ontario, Canada | $94K-$127K/yr - Possible repost | Dec 10, 2026<br><sub>9 days old</sub> | <a href="https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688"><strong>Apply</strong></a> | <!--id:0-->
@@ -166,24 +166,24 @@
 | MDA | Junior Test Engineer - Payload, Platform and Spacecraft | Sainte-Anne-de-Bellevue, QC, Canada | - | Nov 25, 2026<br><sub>24 days old</sub> | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=be0bdc3b-5dba-4999-ae2d-92b7368c4eb2"><strong>Apply</strong></a> | <!--id:324940-->
 | Microart Services, Inc. | Jr. Hardware/Software Test Developer | 1490 Denison St, Markham, ON L3R 9T7, Canada | - | Nov 25, 2026<br><sub>24 days old</sub> | <a href="https://jobs.dayforcehcm.com/en-US/microart/CANDIDATEPORTAL/jobs/792"><strong>Apply</strong></a> | <!--id:324985-->
 
-<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 93 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>444 open</sub></p>
+<p><a href="NEW_GRAD.md#tech-new-grad-roles"><strong>See all 93 tech new-grad roles</strong></a> - <a href="NEW_GRAD.md"><strong>Browse every new-grad &amp; early-career role</strong></a> <sub>443 open</sub></p>
 
 ## Where the roles are
 
 | City or region | Internships | New grad |
 |---|---:|---:|
-| Greater Toronto Area | 653 | 127 |
+| Greater Toronto Area | 652 | 126 |
 | Greater Montreal | 195 | 28 |
-| Metro Vancouver | 102 | 47 |
-| Calgary | 92 | 41 |
-| Ottawa-Gatineau | 85 | 34 |
+| Metro Vancouver | 101 | 47 |
+| Calgary | 91 | 41 |
+| Ottawa-Gatineau | 86 | 34 |
 | Edmonton | 30 | 17 |
 | Waterloo Region | 32 | 10 |
 | Halifax | 22 | 13 |
 | Winnipeg | 24 | 8 |
 | Quebec City | 12 | 0 |
 | Remote-friendly | 11 | 4 |
-| Other Canadian locations | 473 | 134 |
+| Other Canadian locations | 468 | 134 |
 
 <sub>A role that lists several places counts once in each.</sub>
 
@@ -191,7 +191,7 @@
 
 | Company | Internships | New grad | Total |
 |---|---:|---:|---:|
-| Royal Bank of Canada | 149 | 5 | 154 |
+| Royal Bank of Canada | 145 | 5 | 150 |
 | BMO | 64 | 2 | 66 |
 | Stantec | 19 | 33 | 52 |
 | Walmart | 51 | 1 | 52 |
@@ -211,7 +211,7 @@
 | Winter/Fall 2027 | 1 |
 | Winter/Summer 2027 | 5 |
 | Spring 2027 | 19 |
-| Summer 2027 | 517 |
+| Summer 2027 | 512 |
 | Fall 2027 | 16 |
 | Spring 2028 | 2 |
 
@@ -230,9 +230,9 @@
 </div>
 
 <p align="center">
-  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1684 open</sub>
+  <a href="INTERNSHIPS.md"><strong>All internships &amp; co-ops</strong></a> <sub>1677 open</sub>
   &nbsp;&nbsp;-&nbsp;&nbsp;
-  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>444 open</sub>
+  <a href="NEW_GRAD.md"><strong>All new grad &amp; early career</strong></a> <sub>443 open</sub>
 </p>
 
 ---
