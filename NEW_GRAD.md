@@ -157,6 +157,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| AtkinsRealis | Junior Mechanical Engineer | CA.ON.Mississauga.2251 Speakman Drive | Hybrid / on-site | Dec 11, 2026<br><sub>9 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONMississauga2251-Speakman-Drive/Junior-Mechanical-Engineer_R-163857"><strong>Apply</strong></a> | <!--id:325732-->
 | Colliers | NEW Junior Accountant \| Revenue and Commissions | Vancouver, British Columbia, Canada, Vancouver - Oceanic Plaza | $59.952K-$65K/yr - Canadian work authorization - Hybrid / on-site | Dec 18, 2026<br><sub>2 days old</sub> | <a href="https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Vancouver-British-Columbia-Canada/Junior-Accountant---Revenue-and-Commissions_JR19086"><strong>Apply</strong></a> | <!--id:326372-->
 | CIMA+ | NEW Engineering Trainee-Bridge | Ottawa, Ontario, Canada | - | Dec 18, 2026<br><sub>2 days old</sub> | <a href="https://jobs.smartrecruiters.com/CIMA2/744000167959060"><strong>Apply</strong></a> | <!--id:326379-->
 | CIMA+ | NEW Engineering Trainee-Bridge | Gatineau, Quebec, Canada | - | Dec 18, 2026<br><sub>2 days old</sub> | <a href="https://jobs.smartrecruiters.com/CIMA2/744000167959389"><strong>Apply</strong></a> | <!--id:326380-->
