@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Nokia | NEW Jr. Hardware Engineer | Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43016"><strong>Apply</strong></a> | <!--id:326573-->
 | Affirm | NEW Software Engineer I | Remote Canada | $101K-$175K/yr - Remote | Dec 22, 2026<br><sub>today</sub> | <a href="https://job-boards.greenhouse.io/affirm/jobs/8234910003"><strong>Apply</strong></a> | <!--id:326524-->
 | Crewlia | NEW Junior Machine Learning Engineer (Remote) | Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4505411083"><strong>Apply</strong></a> | <!--id:0-->
 | Powerhouse Controls Ltd | NEW Automation Integration Specialist - Junior | Cambridge, Ontario, Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4496229836"><strong>Apply</strong></a> | <!--id:0-->
@@ -159,6 +160,8 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| CBCL Limited | NEW Junior Electrical Technologist | Halifax, Nova Scotia | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://cbcl.bamboohr.com/careers/523"><strong>Apply</strong></a> | <!--id:326571-->
+| CBCL Limited | NEW Electrical Engineer in Training | Halifax, Nova Scotia | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://cbcl.bamboohr.com/careers/522"><strong>Apply</strong></a> | <!--id:326570-->
 | Bell | NEW 2027 Graduate Program - Networks | Montreal, Quebec, Canada | Graduating 2027 - Hybrid / on-site - Assessment likely | Dec 22, 2026<br><sub>today</sub> | <a href="https://jobs.bell.ca/ca/en/job/BECACA432430EXTERNALENCA"><strong>Apply</strong></a> | <!--id:321068-->
 | Crewlia | NEW Associate Forward Deployed Engineer (aFDE) | Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4505403415"><strong>Apply</strong></a> | <!--id:0-->
 | Onterris | NEW Junior Environmental Scientist/Engineer/Technologist | 2 Locations, CAN Alberta Cold Lake | $25-$28/hr - Assessment likely - Possible repost | Dec 21, 2026<br><sub>1 day old</sub> | <a href="https://onterris.wd1.myworkdayjobs.com/ONT/job/CAN-Alberta-Cold-Lake/Junior-Environmental-Scientist-Engineer-Technologist_R9148"><strong>Apply</strong></a> | <!--id:326504-->
