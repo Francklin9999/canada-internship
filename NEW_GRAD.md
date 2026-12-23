@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| McKesson | Associate ServiceNow AI Developer | CAN, ON, Mississauga, Mississauga, ON, CAN - 2300 Meadowvale Blvd (MC74) | $56.8K-$75.7K/yr - Co-op enrollment - Hybrid / on-site | Dec 8, 2026<br><sub>15 days old</sub> | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157778"><strong>Apply</strong></a> | <!--id:325503-->
 | Nokia | NEW Jr. Hardware Engineer | Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43016"><strong>Apply</strong></a> | <!--id:326573-->
 | Affirm | NEW Software Engineer I | Remote Canada | $101K-$175K/yr - Remote | Dec 22, 2026<br><sub>today</sub> | <a href="https://job-boards.greenhouse.io/affirm/jobs/8234910003"><strong>Apply</strong></a> | <!--id:326524-->
 | Crewlia | NEW Junior Machine Learning Engineer (Remote) | Canada | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4505411083"><strong>Apply</strong></a> | <!--id:0-->
@@ -160,6 +161,9 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Onterris | NEW Water Engineer In Training | 2 Locations, CAN Alberta Edmonton | $32-$42/hr - Co-op enrollment - Assessment likely - Possible repost | Dec 23, 2026<br><sub>today</sub> | <a href="https://onterris.wd1.myworkdayjobs.com/ONT/job/CAN-Alberta-Edmonton/Water-Engineer-In-Training_R9154"><strong>Apply</strong></a> | <!--id:326594-->
+| mecka | NEW Junior Accountant | Toronto GTA | CA$65K - CA$75K - Co-op enrollment | Dec 22, 2026<br><sub>1 day old</sub> | <a href="https://jobs.ashbyhq.com/mecka.ai/a755cf72-d792-47e5-b1e2-23df54541d8e"><strong>Apply</strong></a> | <!--id:326599-->
+| AtkinsRealis | Junior Mechanical Engineer | CA.ON.Mississauga.2251 Speakman Drive | Hybrid / on-site | Dec 11, 2026<br><sub>12 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONMississauga2251-Speakman-Drive/Junior-Mechanical-Engineer_R-163857"><strong>Apply</strong></a> | <!--id:325732-->
 | CBCL Limited | NEW Junior Electrical Technologist | Halifax, Nova Scotia | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://cbcl.bamboohr.com/careers/523"><strong>Apply</strong></a> | <!--id:326571-->
 | CBCL Limited | NEW Electrical Engineer in Training | Halifax, Nova Scotia | - | Dec 22, 2026<br><sub>today</sub> | <a href="https://cbcl.bamboohr.com/careers/522"><strong>Apply</strong></a> | <!--id:326570-->
 | Bell | NEW 2027 Graduate Program - Networks | Montreal, Quebec, Canada | Graduating 2027 - Hybrid / on-site - Assessment likely | Dec 22, 2026<br><sub>today</sub> | <a href="https://jobs.bell.ca/ca/en/job/BECACA432430EXTERNALENCA"><strong>Apply</strong></a> | <!--id:321068-->
