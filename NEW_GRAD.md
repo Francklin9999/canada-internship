@@ -199,6 +199,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| AtkinsRealis | Junior Mechanical Engineer | CA.ON.Mississauga.2251 Speakman Drive | Hybrid / on-site | Dec 11, 2026<br><sub>14 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONMississauga2251-Speakman-Drive/Junior-Mechanical-Engineer_R-163857"><strong>Apply</strong></a> | <!--id:325732-->
 | Canadian Nuclear Laboratories | Mechanical Technologist, Design (New Grad) | Chalk River, Ontario, Canada | Hybrid / on-site - Security clearance | - | <a href="https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?cws=37&amp;org=CNLLTD&amp;rid=8922"><strong>Apply</strong></a> | <!--id:328440-->
 | GEI Consultants | New Graduate - Civil Technologist | Kitchener, Ontario | - | - | <a href="https://jobs.jobvite.com/gei-consultants/job/ohV0Afww"><strong>Apply</strong></a> | <!--id:328435-->
 | Capital Automotive Group | NEW Junior Service Advisor | Regina, SK, GMC Regina | Possible repost | Dec 24, 2026<br><sub>today</sub> | <a href="https://capitalauto.wd3.myworkdayjobs.com/capitalgmcareersite/job/Regina-SK/Junior-Service-Advisor_R3072"><strong>Apply</strong></a> | <!--id:328380-->
