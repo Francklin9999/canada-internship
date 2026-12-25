@@ -53,6 +53,8 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| CNH | Test Engineer I | Calgary, AB, Canada | - | - | <a href="https://join.cnh.com/job/Calgary-Test-Engineer-I-AB/1367231855/"><strong>Apply</strong></a> | <!--id:327159-->
+| Central 1 | Junior Data Engineer-(Hybrid) | Vancouver, British Columbia, Canada | $65K-$78K/yr - Hybrid / on-site - Talent pool - Possible repost | Dec 17, 2026<br><sub>8 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4503420613"><strong>Apply</strong></a> | <!--id:0-->
 | Deloitte | TetT Ingenierie IA et donnees,Solutions liees aux operations, secteurs et domaines Nouveaux diplomes | Toronto, ON, Canada | Cover letter | - | <a href="https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Ing%C3%A9nierie-IA-et-donn%C3%A9es%2CSolutions-li%C3%A9es-aux-op%C3%A9rations%2C-secteurs-et-domaines-Nouveaux-dipl%C3%B4m%C3%A9s-ON-M5H-0A9/1454825900/"><strong>Apply</strong></a> | <!--id:328407-->
 | Deloitte | TetT - Cyberstrategie et transformation-Nouveaux diplomes de 2027 | Toronto, ON, Canada | $65K-$122K/yr - Cover letter - Portfolio / GitHub | - | <a href="https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Cyberstrat%C3%A9gie-et-transformation-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-ON-M5H-0A9/1459617800/"><strong>Apply</strong></a> | <!--id:328417-->
 | Deloitte | TetT - Cyberstrategie - Confiance et confidentialite numeriques Nouveaux diplomes de 2027 | Toronto, ON, Canada | $65K-$122K/yr - Cover letter - Portfolio / GitHub | - | <a href="https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Cyberstrat%C3%A9gie-Confiance-et-confidentialit%C3%A9-num%C3%A9riques-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-ON-M5H-0A9/1457782300/"><strong>Apply</strong></a> | <!--id:328418-->
