@@ -199,6 +199,8 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Magnite | Account Executive - AdTech Operations ( Entry Level) - Fixed Term Contract | Canada - Toronto | 12 month term - French / bilingual - Hybrid / on-site | Dec 13, 2026<br><sub>13 days old</sub> | <a href="https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/Canada---Toronto/Account-Executive---AdTech-Operations---Entry-Level----Fixed-Term-Contract_R-01448"><strong>Apply</strong></a> | <!--id:328618-->
+| Magnite | Account Executive - AdTech Sales ( Entry Level)  - Fixed Term Contract | Canada - Toronto | 12 month term - Hybrid / on-site - Talent pool | Dec 13, 2026<br><sub>13 days old</sub> | <a href="https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/Canada---Toronto/Account-Executive---AdTech-Sales---Entry-Level-----Fixed-Term-Contract_R-01456"><strong>Apply</strong></a> | <!--id:328617-->
 | WSP | NEW Junior Materials Technician - Whitehorse, YT | Whitehorse, YT, Canada | - | Dec 24, 2026<br><sub>2 days old</sub> | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101861"><strong>Apply</strong></a> | <!--id:328529-->
 | WSP | Junior Designer / Engineer / EIT, Bridges | Winnipeg, MB, Canada | - | Dec 18, 2026<br><sub>8 days old</sub> | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101604"><strong>Apply</strong></a> | <!--id:328542-->
 | WSP | Mechanical Engineer-in-Training, Buildings | Calgary, AB, Canada | - | Dec 18, 2026<br><sub>8 days old</sub> | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101126"><strong>Apply</strong></a> | <!--id:328537-->
