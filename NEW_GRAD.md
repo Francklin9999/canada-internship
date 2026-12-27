@@ -199,6 +199,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| WSP | Junior Geotechnical Engineer | Mississauga, ON, Canada | - | Oct 15, 2026<br><sub>73 days old</sub> | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94182"><strong>Apply</strong></a> | <!--id:328620-->
 | Magnite | Account Executive - AdTech Operations ( Entry Level) - Fixed Term Contract | Canada - Toronto | 12 month term - French / bilingual - Hybrid / on-site | Dec 13, 2026<br><sub>13 days old</sub> | <a href="https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/Canada---Toronto/Account-Executive---AdTech-Operations---Entry-Level----Fixed-Term-Contract_R-01448"><strong>Apply</strong></a> | <!--id:328618-->
 | Magnite | Account Executive - AdTech Sales ( Entry Level)  - Fixed Term Contract | Canada - Toronto | 12 month term - Hybrid / on-site - Talent pool | Dec 13, 2026<br><sub>13 days old</sub> | <a href="https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/Canada---Toronto/Account-Executive---AdTech-Sales---Entry-Level-----Fixed-Term-Contract_R-01456"><strong>Apply</strong></a> | <!--id:328617-->
 | WSP | NEW Junior Materials Technician - Whitehorse, YT | Whitehorse, YT, Canada | - | Dec 24, 2026<br><sub>2 days old</sub> | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101861"><strong>Apply</strong></a> | <!--id:328529-->
