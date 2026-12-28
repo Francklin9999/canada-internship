@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| CNH | Test Engineer I | Calgary, AB, Canada | - | - | <a href="https://join.cnh.com/job/Calgary-Test-Engineer-I-AB/1367231855/"><strong>Apply</strong></a> | <!--id:327159-->
 | WowSuite, DFO Performance, OnPoint Health Media &amp; Tech | NEW JUNIOR FRONT END DEVELOPER \| TELEHEALTH AND ECOMMERCE | Halifax, Nova Scotia | Portfolio / GitHub | Dec 28, 2026<br><sub>today</sub> | <a href="https://wowsuite.bamboohr.com/careers/1388"><strong>Apply</strong></a> | <!--id:328633-->
 | Crewlia | NEW Software Engineer, New Grad (Zara) (Remote) | Canada | - | Dec 28, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4506808185"><strong>Apply</strong></a> | <!--id:0-->
 | Deloitte | TetT Ingenierie IA et donnees,Solutions liees aux operations, secteurs et domaines Nouveaux diplomes | Toronto, ON, Canada | Cover letter | - | <a href="https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Ing%C3%A9nierie-IA-et-donn%C3%A9es%2CSolutions-li%C3%A9es-aux-op%C3%A9rations%2C-secteurs-et-domaines-Nouveaux-dipl%C3%B4m%C3%A9s-ON-M5H-0A9/1454825900/"><strong>Apply</strong></a> | <!--id:328407-->

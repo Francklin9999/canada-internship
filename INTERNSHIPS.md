@@ -653,6 +653,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Groupe Ocean | Stagiaire en mecanique | Les Mechins, Canada | - | - | <a href="https://carrieres.groupocean.com/job/Les-M%C3%A9chins-Stagiaire-en-m%C3%A9canique-QC/602714417/"><strong>Apply</strong></a> | <!--id:327392-->
 | Walmart | NEW (CAN) Retail Pharmacy Student (CA) | Vaughan, ON, (CAN) ON CONCORD 03174 WM SUPERCENTER | $20-$29.37/hr | Dec 28, 2026<br><sub>today</sub> | <a href="https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Vaughan-ON/XMLNAME--CAN--Retail-Pharmacy-Student--CA-_R-2747375"><strong>Apply</strong></a> | <!--id:328779-->
 | Walmart | NEW (CAN) Retail Pharmacy Student (CA) | Bedford, NS, (CAN) NS BEDFORD 03081 WM SUPERCENTER | $22.9-$33.75/hr | Dec 28, 2026<br><sub>today</sub> | <a href="https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bedford-NS/XMLNAME--CAN--Retail-Pharmacy-Student--CA-_R-2746534"><strong>Apply</strong></a> | <!--id:328777-->
 | Canadian Tire | NEW Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON, Oakville 01 | Summer 2027 - $23-$37/hr - Apply by Jan 11, 2027 - 4 month term - Possible repost | Dec 28, 2026<br><sub>today</sub> | <a href="https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644"><strong>Apply</strong></a> | <!--id:328753-->
