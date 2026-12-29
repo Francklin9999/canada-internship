@@ -53,6 +53,9 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Bank of Montreal | NEW Data Science Analyst - Audit AI &amp; Analytics (New or Recent Graduate Opportunity) Immediate Start Date - 1 year Contract | Toronto, ON, CAN, FCP | $55K-$115K/yr - Apply by Jan 15, 2027 - Student status | Dec 29, 2026<br><sub>today</sub> | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1"><strong>Apply</strong></a> | <!--id:328915-->
+| Affirm | Software Engineer I | Winnipeg, Manitoba, Canada | $101K-$175K/yr - Remote | Dec 22, 2026<br><sub>7 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4504481081"><strong>Apply</strong></a> | <!--id:0-->
+| Solace | Junior Software Developer | Ottawa, Ontario, Canada | - | Dec 16, 2026<br><sub>13 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4503260914"><strong>Apply</strong></a> | <!--id:0-->
 | CNH | Test Engineer I | Calgary, AB, Canada | - | - | <a href="https://join.cnh.com/job/Calgary-Test-Engineer-I-AB/1367231855/"><strong>Apply</strong></a> | <!--id:327159-->
 | WowSuite, DFO Performance, OnPoint Health Media &amp; Tech | NEW JUNIOR FRONT END DEVELOPER \| TELEHEALTH AND ECOMMERCE | Halifax, Nova Scotia | Portfolio / GitHub | Dec 28, 2026<br><sub>today</sub> | <a href="https://wowsuite.bamboohr.com/careers/1388"><strong>Apply</strong></a> | <!--id:328633-->
 | Crewlia | NEW Software Engineer, New Grad (Zara) (Remote) | Canada | - | Dec 28, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4506808185"><strong>Apply</strong></a> | <!--id:0-->
@@ -192,6 +195,9 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Parsons | EIT- Municipal Roads | CA - ON, Toronto, R189380, Multiple Locations Available | $55K-$105K/yr - Hybrid / on-site | - | <a href="https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Toronto/EIT--Municipal-Roads_R189380"><strong>Apply</strong></a> | <!--id:328943-->
+| Clutch | NEW Jr. Accounts Payable Analyst | Toronto, Ontario, Canada | $48K-$50K/yr - Hybrid / on-site | Dec 29, 2026<br><sub>today</sub> | <a href="https://job-boards.greenhouse.io/clutch/jobs/6308284004"><strong>Apply</strong></a> | <!--id:328871-->
+| EMCO Corporation | NEW Strategic Development Program Trainee | Port Coquitlam, BC, Canada | - | Dec 29, 2026<br><sub>today</sub> | <a href="https://jobs.smartrecruiters.com/EMCOCorporation/744000169267209"><strong>Apply</strong></a> | <!--id:328913-->
 | Rio Tinto | NEW Genie Civil-Nouveau Diplome | Sept-Iles | Apply by Jan 30, 2027 - French / bilingual | Dec 28, 2026<br><sub>today</sub> | <a href="https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Sept-les/Gnie-Civil-Nouveau-Diplm_R73320"><strong>Apply</strong></a> | <!--id:328775-->
 | Parsons | Associate Civil Engineer - Structural Bridges (EIT) | CA - ON, Oakville, R189668, Multiple Locations Available | $55K-$105K/yr | - | <a href="https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Oakville/Associate-Civil-Engineer---Structural-Bridges--EIT-_R189668"><strong>Apply</strong></a> | <!--id:328761-->
 | Parsons | Water &amp; Wastewater Engineer-in-Training | CA - AB, Calgary, R189292, Multiple Locations Available | 18 month term | - | <a href="https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Calgary/Water---Wastewater-Engineer-in-Training_R189292-1"><strong>Apply</strong></a> | <!--id:328764-->
