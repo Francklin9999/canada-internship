@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| CNH | Test Engineer I | Calgary, AB, Canada | - | - | <a href="https://join.cnh.com/job/Calgary-Test-Engineer-I-AB/1367231955/"><strong>Apply</strong></a> | <!--id:327152-->
 | Crewlia | NEW Software Engineer, New Grad (Zara) (Remote) | Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4507586941"><strong>Apply</strong></a> | <!--id:0-->
 | Tower Research Capital | NEW Developpeur de logiciels C++ nouvellement diplome / New Grad C++ Software Developer | Montreal, Quebec, Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4466523490"><strong>Apply</strong></a> | <!--id:0-->
 | Royal Bank of Canada | NEW Data Engineer, RBC Amplify 2027 | TORONTO, Ontario, Canada, 180 WELLINGTON ST W:TORONTO | Apply by Jan 8, 2027 - Co-op enrollment - Talent pool | Dec 30, 2026<br><sub>1 day old</sub> | <a href="https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458"><strong>Apply</strong></a> | <!--id:328979-->
@@ -187,6 +188,9 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Cintas | Management Trainee | Mississauga, ON, Canada | $64K/yr - Co-op enrollment | - | <a href="https://careers.cintas.com/job/Mississauga-Management-Trainee-ON-L4Z-4G3/1462072900/"><strong>Apply</strong></a> | <!--id:329200-->
+| AtkinsRealis | Junior Mechanical Engineer | CA.ON.Mississauga.2251 Speakman Drive | Hybrid / on-site | Dec 11, 2026<br><sub>20 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONMississauga2251-Speakman-Drive/Junior-Mechanical-Engineer_R-163857"><strong>Apply</strong></a> | <!--id:325732-->
+| EMCO Corporation | Strategic Development Program Trainee | Guelph, ON, Canada | - | Aug 6, 2026<br><sub>147 days old</sub> | <a href="https://jobs.smartrecruiters.com/EMCOCorporation/744000141960838"><strong>Apply</strong></a> | <!--id:328070-->
 | Uline | NEW Warehouse Management Trainee | 3 Locations, Edmonton AB | $70K-$85K/yr - 18 month term - 24 month term | Dec 31, 2026<br><sub>today</sub> | <a href="https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Management-Trainee_R2610171-1"><strong>Apply</strong></a> | <!--id:329052-->
 | Uline | NEW Customer Service Management Trainee | 3 Locations, Ontario CA | $29-$34/hr - 24 month term - Hybrid / on-site | Dec 31, 2026<br><sub>today</sub> | <a href="https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Ontario-CA/Customer-Service-Management-Trainee_R2610184-1"><strong>Apply</strong></a> | <!--id:329051-->
 | EMCO Corporation | NEW Future Leaders Program - Management Trainee - Western Canada | Thunder Bay, ON, Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://jobs.smartrecruiters.com/EMCOCorporation/744000169524908"><strong>Apply</strong></a> | <!--id:329027-->

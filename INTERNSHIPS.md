@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Amynta Group | IT Summer Student | Toronto | - | Oct 24, 2026<br><sub>68 days old</sub> | <a href="https://amynta.wd5.myworkdayjobs.com/global/job/Toronto/IT-Summer-Student_2604-0255"><strong>Apply</strong></a> | <!--id:279464-->
 | CAE | NEW Stagiaire - Specialiste de donnees-EN | Montreal, Quebec, Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4474081530"><strong>Apply</strong></a> | <!--id:0-->
 | International Civil Aviation Organization | NEW Internship - AI Developer (5 positions) (IMS/ADB) | Montreal, Quebec, Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4491700527"><strong>Apply</strong></a> | <!--id:0-->
 | IG Wealth Management | Summer Intern 2027 - Cybersecurity, Tech Risk &amp;amp; Fulfillment | Ontario, Canada | Summer 2027 - $49K-$51K/yr - Hybrid / on-site - Returning to school | - | <a href="https://career17.sapsf.com/career?career_job_req_id=14451&amp;career_ns=job_listing&amp;company=investorsgP&amp;navBarLevel=JOB_SEARCH"><strong>Apply</strong></a> | <!--id:328991-->
