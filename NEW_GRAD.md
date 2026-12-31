@@ -200,6 +200,8 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Nutrien | Engineer-In-Training, Process | Fort Saskatchewan, AB, Canada | Co-op enrollment - Transcript - Possible repost | - | <a href="https://jobs.nutrien.com/North-America/job/Fort-Saskatchewan-Engineer-In-Training%2C-Process-AB-T8L-4J1/609320517/"><strong>Apply</strong></a> | <!--id:329006-->
+| EMCO Corporation | Strategic Development Program Trainee | Guelph, ON, Canada | - | Jul 20, 2026<br><sub>164 days old</sub> | <a href="https://jobs.smartrecruiters.com/EMCOCorporation/744000138725299"><strong>Apply</strong></a> | <!--id:328084-->
 | InterRent REIT | NEW Entry Level Pest Control Technician | Ottawa, ON, Canada | - | Dec 30, 2026<br><sub>today</sub> | <a href="https://jobs.dayforcehcm.com/en-US/clv/CANDIDATEPORTAL/jobs/4364"><strong>Apply</strong></a> | <!--id:328962-->
 | AtkinsRealis | Junior Mechanical Engineer | CA.ON.Mississauga.2251 Speakman Drive | Hybrid / on-site | Dec 11, 2026<br><sub>19 days old</sub> | <a href="https://slihrms.wd3.myworkdayjobs.com/careers/job/CAONMississauga2251-Speakman-Drive/Junior-Mechanical-Engineer_R-163859"><strong>Apply</strong></a> | <!--id:325731-->
 | Parsons | EIT- Municipal Roads | CA - ON, Toronto, R189380, Multiple Locations Available | $55K-$105K/yr - Hybrid / on-site | - | <a href="https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Toronto/EIT--Municipal-Roads_R189380"><strong>Apply</strong></a> | <!--id:328943-->
