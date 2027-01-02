@@ -53,6 +53,7 @@
 
 | Company | Role | Location | Details | Posted | Apply |
 |---|---|---|---|---:|---|
+| Affirm | Software Engineer I | Halifax, Nova Scotia, Canada | - | Dec 22, 2026<br><sub>11 days old</sub> | <a href="https://www.linkedin.com/jobs/view/4504480070"><strong>Apply</strong></a> | <!--id:0-->
 | CNH | Test Engineer I | Calgary, AB, Canada | - | - | <a href="https://join.cnh.com/job/Calgary-Test-Engineer-I-AB/1367231955/"><strong>Apply</strong></a> | <!--id:327152-->
 | Crewlia | NEW Software Engineer, New Grad (Zara) (Remote) | Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4507586941"><strong>Apply</strong></a> | <!--id:0-->
 | Tower Research Capital | NEW Developpeur de logiciels C++ nouvellement diplome / New Grad C++ Software Developer | Montreal, Quebec, Canada | - | Dec 31, 2026<br><sub>today</sub> | <a href="https://www.linkedin.com/jobs/view/4466523490"><strong>Apply</strong></a> | <!--id:0-->
